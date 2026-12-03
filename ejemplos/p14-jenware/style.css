@@ -12,6 +12,7 @@ body {
     filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
     background-repeat: repeat-x;
     background-color: #fdf9bd; /* Navegadores antiguos */
+    margin: 0;
 }
 
 
@@ -42,6 +43,8 @@ a:active {
 /* estilos para la sección de introducción */
 #intro {
     text-align: center;
+    margin-top: 2em;
+    margin-bottom: 1em;
 }
 #intro h2 {
     font-size: 1.2em;
@@ -52,6 +55,15 @@ a:active {
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
     font-style: italic;
+    margin: 1em;
+}
+
+h1{
+    margin-bottom: 0;
+}
+
+h2{
+    margin-top: -10px;
 }
 
 /* estilos para la navegación */
