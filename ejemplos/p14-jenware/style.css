@@ -11,7 +11,7 @@ body {
     background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
     filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
     background-repeat: repeat-x;
-    background-color: #fdf9bd; /* Navegadores antiguos */
+    background-color: #F4F7F8; /* Navegadores antiguos */
     margin: 0;
 }
 
@@ -22,6 +22,7 @@ a{
     text-decoration: none;
     border-bottom: 1px dotted;
     padding-bottom: 0.1em;
+    color: #C85A32;
 }
 
 a:link {
@@ -68,7 +69,7 @@ h2{
 
 /* estilos para la navegación */
 #nav {
-    background-color: #751c54;
+    background-color: #1F3A52;
 }
 #nav ul {
     list-style:none;
@@ -96,10 +97,10 @@ h2{
 /* estilos para la sección de productos */
 
 #products {
-    background-color: #FFF;
+    background-color: #FFFFFF;
     line-height: 1.5em;
     padding: 1em;
-    border: 4px double #FFBC53;
+    border: 4px double #5C899D;
     margin: 1em;
 }
 #products h2 {
@@ -111,7 +112,7 @@ h2{
 #products h3 {
     font-size: 1em;
     text-transform: uppercase;
-    color: #F26521;
+    color: #1F3A52;
     border-top: 1px solid;
     border-left: 3px solid;
     padding-left: 1em;
@@ -121,10 +122,10 @@ h2{
 /* estilos para el cuadro de testimonios */
 
 #testimonials {
-    background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
+    background: #DCE7EC url(images/ex-circle-corner.gif) no-repeat left top;
     font-size: .875em;
     line-height: 1.5;
-    color: #633;
+    color: #1F3A52;
     padding: 1em;
     padding-left: 55px;
     border-radius: 20px;
