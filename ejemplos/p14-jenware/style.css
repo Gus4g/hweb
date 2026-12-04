@@ -100,6 +100,7 @@ h2{
     line-height: 1.5em;
     padding: 1em;
     border: 4px double #FFBC53;
+    margin: 1em;
 }
 #products h2 {
     font-size: 1.2em;
@@ -114,6 +115,7 @@ h2{
     border-top: 1px solid;
     border-left: 3px solid;
     padding-left: 1em;
+    margin-top: 2.5em;
 }
 
 /* estilos para el cuadro de testimonios */
@@ -126,6 +128,7 @@ h2{
     padding: 1em;
     padding-left: 55px;
     border-radius: 20px;
+    margin: 1em 10%;
 }
 
 #testimonials h2 {
